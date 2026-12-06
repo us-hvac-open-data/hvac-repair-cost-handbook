@@ -1,13 +1,18 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
-version: 1
 site:
-  title: "HVAC Repair Cost Handbook"
+  title: HVAC Repair Cost Handbook
   structure:
     - type: space
       key: space-handbook
-      title: "HVAC Repair"
+      title: HVAC Repair
       path: handbook
       default: true
       content:
         directory: ./
         language: en
+    - type: space
+      key: space-1
+      title: Home
+      path: home
+      content:
+        directory: ./home
